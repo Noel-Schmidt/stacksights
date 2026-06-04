@@ -1,7 +1,6 @@
-import { html, meta } from '../matchers'
-
-import type { Detector } from '../../types/detector'
 import { Categories } from '../../types/category'
+import type { Detector } from '../../types/detector'
+import { html, meta } from '../matchers'
 
 export const wordpressDetector: Detector = {
   name: 'WordPress',

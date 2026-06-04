@@ -1,7 +1,6 @@
-import { header, html, inlineScript } from '../matchers'
-
-import type { Detector } from '../../types/detector'
 import { Categories } from '../../types/category'
+import type { Detector } from '../../types/detector'
+import { header, html, inlineScript } from '../matchers'
 
 export const nextDetector: Detector = {
   name: 'Next.js',

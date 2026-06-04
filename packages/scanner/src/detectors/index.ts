@@ -1,8 +1,8 @@
-import { detectors } from './registry'
-
 import type { Detection } from '../types/detection'
 import type { Detector, MatchRule } from '../types/detector'
 import type { Signal } from '../types/signal'
+
+import { detectors } from './registry'
 
 function matchValue(input: string, matcher: string | RegExp): boolean {
   if (matcher instanceof RegExp) {

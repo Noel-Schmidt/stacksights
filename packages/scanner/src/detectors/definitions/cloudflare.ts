@@ -1,7 +1,6 @@
-import { header } from '../matchers'
-
-import type { Detector } from '../../types/detector'
 import { Categories } from '../../types/category'
+import type { Detector } from '../../types/detector'
+import { header } from '../matchers'
 
 export const cloudflareDetector: Detector = {
   name: 'Cloudflare',

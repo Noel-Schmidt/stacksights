@@ -19,12 +19,15 @@
     "build": "tsup",
     "dev": "tsup --watch",
     "typecheck": "tsc --noEmit",
-    "test:scan": "tsx src/test.ts"
+    "test:scan": "tsx src/test.ts",
+    "lint": "eslint . --ext .ts,.js",
+    "lint:fix": "eslint . --ext .ts,.js --fix"
   },
   "dependencies": {
     "cheerio": "^1.2.0"
   },
   "devDependencies": {
+    "@stacksights/eslint-config": "workspace:*",
     "@types/node": "^25.9.1",
     "tsup": "^8.5.0",
     "tsx": "^4.22.4",

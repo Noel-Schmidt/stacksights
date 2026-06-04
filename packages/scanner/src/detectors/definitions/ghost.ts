@@ -1,7 +1,6 @@
-import { html, meta } from '../matchers'
-
 import { Categories } from '../../types/category'
 import type { Detector } from '../../types/detector'
+import { html, meta } from '../matchers'
 
 export const ghostDetector: Detector = {
   name: 'Ghost',

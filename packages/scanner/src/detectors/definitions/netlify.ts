@@ -1,7 +1,6 @@
-import { header, html } from '../matchers'
-
 import { Categories } from '../../types/category'
 import type { Detector } from '../../types/detector'
+import { header, html } from '../matchers'
 
 export const netlifyDetector: Detector = {
   name: 'Netlify',

@@ -1,7 +1,6 @@
-import { html, inlineScript } from '../matchers'
-
-import type { Detector } from '../../types/detector'
 import { Categories } from '../../types/category'
+import type { Detector } from '../../types/detector'
+import { html, inlineScript } from '../matchers'
 
 export const nuxtDetector: Detector = {
   name: 'Nuxt',

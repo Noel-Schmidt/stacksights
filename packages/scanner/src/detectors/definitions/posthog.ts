@@ -1,7 +1,6 @@
-import { html, script } from '../matchers'
-
 import { Categories } from '../../types/category'
 import type { Detector } from '../../types/detector'
+import { html, script } from '../matchers'
 
 export const posthogDetector: Detector = {
   name: 'PostHog',

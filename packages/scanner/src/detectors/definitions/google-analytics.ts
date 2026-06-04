@@ -1,7 +1,6 @@
-import { html, script } from '../matchers'
-
-import type { Detector } from '../../types/detector'
 import { Categories } from '../../types/category'
+import type { Detector } from '../../types/detector'
+import { html, script } from '../matchers'
 
 export const googleAnalyticsDetector: Detector = {
   name: 'Google Analytics',

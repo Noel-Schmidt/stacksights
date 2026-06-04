@@ -1,7 +1,6 @@
-import { scriptAttribute } from '../matchers'
-
 import { Categories } from '../../types/category'
 import type { Detector } from '../../types/detector'
+import { scriptAttribute } from '../matchers'
 
 export const plausibleDetector: Detector = {
   name: 'Plausible',

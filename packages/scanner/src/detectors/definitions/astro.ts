@@ -1,7 +1,6 @@
-import { html } from '../matchers'
-
 import { Categories } from '../../types/category'
 import type { Detector } from '../../types/detector'
+import { html } from '../matchers'
 
 export const astroDetector: Detector = {
   name: 'Astro',
